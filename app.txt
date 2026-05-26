@@ -1,5 +1,0 @@
-om
-
-
-1) git init
- 
